@@ -20,7 +20,7 @@ spring:
         format_sql: true
   ai:
     openai:
-      api-key: sk-80c1c6588e5f44e5a63f221ec19d55f0
+      api-key: xxxx
       base-url: https://api.deepseek.com
       chat:
         options:
