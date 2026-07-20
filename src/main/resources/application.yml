@@ -5,7 +5,7 @@ spring:
   datasource:
     url: jdbc:h2:mem:deepseek_history_chat;MODE=MySQL;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
     driver-class-name: org.h2.Driver
-    username: sa
+    username: xx
     password:
   h2:
     console:
@@ -21,7 +21,7 @@ spring:
   ai:
     openai:
       api-key: xxxx
-      base-url: https://api.deepseek.com
+      base-url: xxxxxxxx
       chat:
         options:
           model: deepseek-chat
